@@ -1,3 +1,7 @@
+### 这个 repo 产生于 AI coding agent 还未兴起的上古时代，现在已经有很多很优秀的聚合，我已很久没有维护，并且后续也不计划维护了~
+
+---
+
 ## RSSBlog
 
 <img width="1763" height="934" alt="image" src="https://github.com/user-attachments/assets/4e77dcc6-500a-4666-afa5-02a42e09da1f" />
